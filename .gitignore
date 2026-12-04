@@ -1,0 +1,39 @@
+# Datasets & large audio archives
+*.zip
+*.tar.gz
+lab-4-data-tts/
+data/
+datasets/
+*.wav
+*.flac
+*.mp3
+
+# Model weights & checkpoints (keep JSON state summaries!)
+outputs/**/models/
+outputs/**/mel_preds/
+outputs/**/audio_synth/
+outputs/**/resampled_22050/
+*.ckpt
+*.nemo
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+lightning_logs/
+wandb/
+
+# Local secrets
+.env
+*.token

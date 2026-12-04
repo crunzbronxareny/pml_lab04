@@ -1,0 +1,27 @@
+{
+  "run_id": "task_1_process_eda_20261204_221232",
+  "status": "completed",
+  "mode": "quick_preview",
+  "metrics": {
+    "splits": {
+      "train": {
+        "num_utterances": 168,
+        "num_speakers": 1,
+        "total_duration_sec": 897.65,
+        "mean_word_len": 8.34
+      },
+      "val": {
+        "num_utterances": 10,
+        "num_speakers": 1,
+        "total_duration_sec": 48.42,
+        "mean_word_len": 8.0
+      },
+      "test": {
+        "num_utterances": 20,
+        "num_speakers": 1,
+        "total_duration_sec": 104.51,
+        "mean_word_len": 8.9
+      }
+    }
+  }
+}
